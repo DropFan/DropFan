@@ -20,71 +20,87 @@ Here are some ideas to get you started:
 > AI is not just a technological revolution.\
 > It is a sharp knife, cutting through systems, structures, and human society.
 
-**Tiger / INTP / Geek**  
-**Software Architect · Full Stack Engineer · AI-Native Builder**
+# Hello, world. I'm Tiger.
 
-Hacking for fun. Build > Talk. Leverage > Labor.
+**Geek · Engineer · Maker · Explorer**
 
-## About Me
+A native of the early Internet, driven by curiosity and a love of building things.
 
-I’m Tiger.
+*Hacking 4 fun.*
+*Build > Talk.*
+*Leverage > Labor.*
 
-I grew up with the classical internet — BBS, games, tinkering, network security, and early web development. Curiosity has been my main driver ever since.
+[Website · V2DL.net](https://v2dl.net/) · [X](https://x.com/DropFan) · [Guestbook](https://github.com/DropFan/DropFan/issues/1)
 
-Over the past 20+ years, I’ve worked across backend architecture and full-stack engineering, with hands-on experience in both **0→1 product building** and **large-scale internet systems**.
+## About
 
-I’ve worked on products and systems in:
-- weather products
-- ride-hailing
-- food delivery / instant logistics
-- e-commerce transactions
-- international / global products
+I grew up with computers, games, BBS, network security, and the early web. Curiosity has been my main driver ever since. What began as a childhood fascination gradually became a lifelong pursuit.
 
-I’m particularly interested in:
-- distributed systems
-- high-concurrency / high-availability architecture
-- system refactoring and performance optimization
-- AI-Native products, agents, workflows, and automation
-- building software faster in the age of AI
+Over two decades of tinkering with technology and more than a decade of professional software engineering have taken me from web development to large-scale distributed systems, software architecture, indie hacking, and artificial intelligence.
 
-### Current Focus
+I've built products and systems across mobility, logistics, e-commerce, and global Internet services, with experience in both 0→1 product building and large-scale software architecture.
 
-- Building AI-native products and real-world automation systems
-- Exploring agents, workflows, and engineering leverage
-- Researching and developing AI / LLM / Agent systems and applications
-- Shipping full-stack products for the global market
-- Thinking about how AI is reshaping software, work, and value creation
+These days, I'm building AI-native products and exploring intelligent systems, while remaining curious about the world beyond technology.
 
-### Tech Stack
+## Selected Works
 
-- **AI Coding:** Claude Code, Codex, Cursor
-- **Editor:** Vim, VS Code
-- **Languages:** Golang, Python, TypeScript, JavaScript, PHP
-- **Frontend:** React, Next.js, HTML/CSS
-- **Backend / Infra:** Redis, MySQL, PostgreSQL, Nginx, Linux
+Things I build out of curiosity, necessity, or simply for fun.
 
-### Beliefs
+| Project | Description |
+| --- | --- |
+| [Codelens](https://github.com/DropFan/codelens) | A fast, all-in-one code analysis toolkit for developers and AI agents, written in Rust. |
+| [Persona](https://persona.v2dl.net/) | Explore personality, understand ourselves, and discover individual differences. |
+| [Loan Calculator](https://loan.v2dl.net/) | Loan calculations, repayment simulations, and financial decisions. |
+| [Claude Code Plugins](https://github.com/DropFan/claude-code-plugins) | Plugins and extensions for agentic software development. |
+| [Snake Game](https://snake-game.v2dl.net/) | A little nostalgia from the early Internet. |
 
-- Stay curious
-- Think independently
-- Build, share, and iterate
-- Respect complexity, but seek simplicity
-- Play the long game
+More projects and experiments at [V2DL.net](https://v2dl.net/).
 
-### Beyond Work
+## Current Focus
 
-I also spend a lot of time exploring:
-- history, technology, humanities, and economics
-- indie hacking, AI, and global products
-- Apple products, smart home, networking, housing
-- walking, movies, games, and random rabbit holes on the internet
+- **Intelligent Systems** — Agents, memory, context, tools, and the architecture of intelligence.
+- **AI-Native Software** — Rethinking how software is designed, built, and operated in the age of AI.
+- **Independent Creation** — Building useful products, open-source tools, and experiments for the global Internet.
 
-A classical internet native, still learning, still building, still having fun.
+> Architecture is the bottleneck of intelligence.
 
-## Writing/Blog:
+## Engineering & Expertise
+
+- **Languages:** Go, Rust, Python, PHP, TypeScript
+- **Systems:** Distributed architecture, scalability, reliability, performance
+- **Products:** Full-stack engineering, 0→1 product development
+- **AI:** LLMs, agents, context engineering, automation, MCP
+
+
+## Beyond Technology
+
+I'm fascinated by history, civilization, science, philosophy, the universe, and the many possibilities of human life.
+
+Technology is one of the ways I explore and understand the world, but certainly not the only one.
+
+## Philosophy & Beliefs
+
+- Stay curious.
+- Think independently.
+- Embrace diversity.
+- Create and share.
+- Respect complexity, but seek simplicity.
+- Play the long game.
+- Value freedom.
+
+**Explore. Discover. Create. Experience.**
+
+## Writing & Sharing
+
+I share thoughts on technology, AI, software engineering, and the changing world.
+
+- Personal website: [V2DL.net](https://v2dl.net/)
+- Email: [hacking4fun@foxmail.com](mailto:hacking4fun@foxmail.com)
+- WeChat: **Hacking4fun**
 公众号：**Hacking4fun**
-
 <img src="https://github.com/DropFan/DropFan/raw/main/assets/wechat_hacking4fun.png" alt="公众号 Hacking4fun" style="width:22em;max-width: 100%;">
+
+An early Internet native, still learning, still building, still having fun.
 
 ## Guestbook [📝Click here to leave a message](https://github.com/DropFan/DropFan/issues/1#react-issue-comment-composer)
 <!-- Guestbook -->
